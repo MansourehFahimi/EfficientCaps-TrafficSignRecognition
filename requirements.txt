@@ -1,5 +1,5 @@
 # EfficientCaps — Degraded Traffic Sign Recognition
-# Mansoureh Fahimi | Student ID: 2359226
+# Mansoureh Fahimi
 # Python 3.10+
 
 torch>=2.0.0
