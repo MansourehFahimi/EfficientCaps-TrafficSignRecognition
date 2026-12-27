@@ -1,18 +1,33 @@
-# EfficientCaps — Degraded Traffic Sign Recognition
-# Mansoureh Fahimi
+# EfficientCaps — Traffic Sign Recognition
+# Author: Mansoureh Fahimi
 # Python 3.10+
+# Minimum dependency versions; not an exact environment lockfile.
+# The notebook uses Google Colab for Drive and file-upload operations.
+# For local GPU use, select a compatible PyTorch/torchvision CUDA build.
 
+# Deep learning
 torch>=2.0.0
 torchvision>=0.15.0
+
+# Dataset and checkpoint access
 datasets>=2.14.0
+huggingface-hub>=0.16.0
+gdown>=4.7.0
+
+# Data processing and image operations
 numpy>=1.24.0
 pandas>=2.0.0
 opencv-python>=4.8.0
 Pillow>=10.0.0
+
+# Detection and inference pipeline
+ultralytics>=8.0.0
+
+# Evaluation and visualization
 scikit-learn>=1.3.0
 matplotlib>=3.7.0
 seaborn>=0.12.0
+
+# Notebook progress bars
 tqdm>=4.65.0
-ultralytics>=8.0.0
-huggingface-hub>=0.16.0
-gdown>=4.7.0
+ipywidgets>=8.0.0
